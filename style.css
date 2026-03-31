@@ -1,0 +1,20 @@
+.gallery{
+    padding:60px 0;
+    background:#f7fbfa;
+    text-align:center;
+}
+
+.gallery h2{
+    font-size:30px;
+    color:#4fa99a;
+    margin-bottom:40px;
+}
+
+
+.gallery-item{
+    background:#fff;
+    border-radius:14px;
+    padding:18px;
+    box-shadow:0 8px 18px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
